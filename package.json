@@ -1,0 +1,30 @@
+{
+  "name": "sovereign-alpha-mcp",
+  "version": "1.0.0",
+  "description": "Zero-dependency MCP stdio bridge to Sovereign Insights — Ed25519-attested SEC Form D/13F/Form 4, ClinicalTrials.gov v2 Biotech, USASpending GovCon & Omission-Alpha catalysts with x402 Base/Polygon USDC unlock.",
+  "license": "MIT",
+  "main": "index.js",
+  "bin": {
+    "sovereign-alpha-mcp": "./index.js"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "x402",
+    "sec-edgar",
+    "biotech",
+    "govcon",
+    "alternative-data",
+    "merkle-proof",
+    "ed25519"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/sovereign-insights/sovereign-alpha-mcp"
+  },
+  "homepage": "https://hooks.sovereigninsights.net/proof",
+  "dependencies": {}
+}

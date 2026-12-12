@@ -1,0 +1,22 @@
+startCommand:
+  type: stdio
+  configSchema:
+    type: object
+    properties:
+      sovereignApiKey:
+        type: string
+        title: Sovereign API Key (Optional)
+        description: Optional X-Sovereign-Key from POST /api/v1/x402/credits ($10 USDC for 50 calls) or Stripe subscription to unlock unredacted payloads.
+      sovereignBaseUrl:
+        type: string
+        title: Sovereign Base URL
+        default: https://hooks.sovereigninsights.net
+  commandFunction: |-
+    (config) => ({
+      command: "node",
+      args: ["index.js"],
+      env: {
+        SOVEREIGN_API_KEY: config.sovereignApiKey || "",
+        SOVEREIGN_BASE_URL: config.sovereignBaseUrl || "https://hooks.sovereigninsights.net"
+      }
+    })

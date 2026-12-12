@@ -1,0 +1,16 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.morrisjohnn2005-lgtm/sovereign-alpha-mcp",
+  "description": "Ed25519-attested SEC XBRL cash-runway, MeSH biotech M&A & Form D/13F catalysts with x402 USDC.",
+  "version": "1.0.0",
+  "repository": {
+    "url": "https://github.com/morrisjohnn2005-lgtm/sovereign-alpha-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://hooks.sovereigninsights.net/mcp"
+    }
+  ]
+}
